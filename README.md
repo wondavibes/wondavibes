@@ -30,10 +30,10 @@ Technical Skills🛠️
 | **Category** | **Technologies & Tools** |
 |-----------------------|--------------------------------------------------------------------------
 ---------------|
-| **Programming** | ![Python](https://img.shields.io/badge/-Python-3776AB?
+| **Programming** | Python(https://img.shields.io/badge/-Python-3776AB?
 style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/-
 JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
-Frameworks| ![Django](https://img.shields.io/badge/-Django-092E20?
+| **Frameworks** | ![Django](https://img.shields.io/badge/-Django-092E20?
 style=flat&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/-
 Flask-000000?style=flat&logo=flask&logoColor=white) |
 | **Databases** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?
